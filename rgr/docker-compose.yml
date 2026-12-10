@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: rgr-postgres
+    environment:
+      POSTGRES_DB: championships
+      # Облікові дані беруться зі змінних середовища (за замовчуванням postgres/postgres)
+      POSTGRES_USER: ${DB_LOGIN:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+    ports:
+      - "5434:5432"
+    volumes:
+      - rgr-data:/var/lib/postgresql/data
+
+volumes:
+  rgr-data:

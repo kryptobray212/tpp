@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+    color: #222;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 30px;
+    background: #1f3b73;
+    color: #fff;
+}
+
+header .logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 16px;
+}
+
+header nav a:hover,
+header nav a.active {
+    text-decoration: underline;
+}
+
+header .user {
+    margin-left: auto;
+}
+
+header .user a {
+    color: #ffd54f;
+    margin-left: 10px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin-top: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border-bottom: 1px solid #ddd;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background: #e8edf7;
+}
+
+form .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+input, select {
+    padding: 6px 8px;
+    font-size: 15px;
+    min-width: 160px;
+}
+
+button, .button {
+    display: inline-block;
+    padding: 7px 14px;
+    border: none;
+    border-radius: 5px;
+    background: #1f3b73;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button.secondary {
+    background: #888;
+}
+
+button.danger {
+    background: #c62828;
+}
+
+.actions button {
+    padding: 4px 10px;
+    font-size: 13px;
+    margin-right: 4px;
+}
+
+.buttons {
+    margin-top: 14px;
+}
+
+.message {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.message.ok {
+    color: #2e7d32;
+}
+
+.message.error {
+    color: #c62828;
+}
+
+.hidden {
+    display: none;
+}
+
+.center {
+    text-align: center;
+}
+
+.big-code {
+    font-size: 72px;
+    font-weight: bold;
+    color: #1f3b73;
+    margin: 10px 0;
+}
